@@ -6,7 +6,7 @@ Repositorio personal con reportes técnicos y writeups en formato PDF de máquin
 
 ## Índice de Writeups
 
-| Máquina / Sala | Categoría / Enfoque | Técnicas y herramientas principales | Reporte |
+| Máquina | Categoría / Enfoque | Técnicas y herramientas principales | Reporte |
 | :--- | :--- | :--- | :---: |
 | **Intermediate Nmap** | Reconocimiento y Red | nmap, netcat, curl, SSH, enumeración del sistema | [Ver PDF](<./CTFs - TryHackMe/Maquina Intermediate Nmap.pdf>) |
 | **Support** | Web Exploitation (RCE) | nmap, gobuster, Burp Suite, *Broken Access Control* (MD5 cookie), LFI, *OS Command Injection* | [Ver PDF](<./CTFs - TryHackMe/Máquina Support.pdf>) |
